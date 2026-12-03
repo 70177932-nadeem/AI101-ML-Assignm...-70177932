@@ -1,1 +1,1 @@
-Flickr8k / Flickr30k Image Captioning Dataset
+Dataset downloaded from Kaggle: Flickr8k (adityajn105/flickr8k).
