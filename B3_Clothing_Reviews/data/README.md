@@ -1,1 +1,1 @@
-dataset
+Dataset downloaded from Kaggle: Women's E-Commerce Clothing Reviews (nicapotato)
