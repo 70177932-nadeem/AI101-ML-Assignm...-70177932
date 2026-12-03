@@ -3,7 +3,11 @@ pandas
 scikit-learn
 matplotlib
 seaborn
+scipy
+ucimlrepo
+kagglehub
+nltk
+pillow
 torch
 torchvision
-transformers
-Pillow
+jupyter
